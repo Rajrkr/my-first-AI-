@@ -1,0 +1,6 @@
+Age, Income ,Credit Score , Approval
+25,20000,10,Approved
+30,35000,5,Not Approved
+40,18000,7.5,Approved
+36,50000,4,Not Approved
+50,15000,8,Approved
